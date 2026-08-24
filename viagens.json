@@ -1,0 +1,22 @@
+{
+  "colombia": {
+    "origem": "GRU",
+    "destino": "MDE",
+    "moeda": "brl"
+  },
+  "navegantes-p-curitiba": {
+    "origem": "NVT",
+    "destino": "CWB",
+    "moeda": "brl"
+  },
+  "europa": {
+    "origem": "GRU",
+    "destino": "LIS",
+    "moeda": "brl"
+  },
+  "eua": {
+    "origem": "GRU",
+    "destino": "MIA",
+    "moeda": "brl"
+  }
+}
